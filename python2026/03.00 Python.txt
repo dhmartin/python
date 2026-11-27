@@ -8,19 +8,34 @@
 
 
 
-01.01 Hola mundo simple
+03.01 Hola mundo simple
 	print("…")
-01.02 Hola mundo con main
+03.02 Hola mundo con main
 	def main():
 	→
-01.03 Suma de enteros con variables y salida con formato
+03.03 Suma de enteros con variables y salida con formato
 	print ("…%d…" % (x,…))
-01.04 Suma de número en coma flotante con variables y salida con formato
+03.04 Suma de números en coma flotante con variables y salida con formato
 	print ("…%14.8f…" % (x,…))
-01.15 Tabla de multiplicar con bucle for y rango
+03.15 Tabla de multiplicar con bucle for y rango
 	for i in range(0,10+1)
-	→	print("…% 3d…" %(…))
-01.17 Tabla de multiplicar con importación de funciones
+	→	print("…% 3d…" % (…))
+03.16 Tabla de multiplicar con bucle while, contador y función con parámetros
+	while i<10
+	def tabla_multiplicar(n):
+03.17 Tabla de multiplicar con importación de funciones
 	from lib.jclib import tabla_multiplicar  # carpeta.nombre + funcion
-
-
+03.18 Secuencia de números en 3 columnas, print sin salto de línea
+	print(…, del='')
+	if … : else:
+03.19 Secuencia de números en columnas con función y parámetro opcional
+	def imprimir_rango(inicio, fin, número_columnas=3):
+03.20 Lista de números en columnas con función y parámetro opcional
+	def imprimir_lista(valores, columnas=3):
+03.25 Entrada de número con conversión y control de excepción
+	input(…)
+	int(…)
+	try: except … :
+03.26 Entrada de número con bucle de reintento
+	while + try/except
+	bandera de acierto
