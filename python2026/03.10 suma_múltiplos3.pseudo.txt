@@ -1,0 +1,14 @@
+PROGRAMA SumatorioMúltiplos3
+VARIABLES
+	inicio,fin: números enteros, entrada, (p.ej.:3,41)
+	suma: número entero, inicialmente 0
+	i: número entero, contador
+
+PROCEDIMIENTO
+	PARA i DESDE inicio HASTA fin INCREMENTANDO +1
+		SI RESTO(i/3)=0
+			ASIGNAR A suma VALOR suma + i
+		FIN-SI
+	FIN-PARA
+	
+	ESCRIBIR suma

@@ -1,0 +1,26 @@
+# https://www.mclibre.org/consultar/python/
+# https://www.w3schools.com/python/
+
+# 	python3 --version
+# 	>>> import sys ; print (sys.version)
+
+# printf: https://realpython.com/python-string-formatting/#formatting-strings-with-the-modulo-operator
+
+
+
+01.01 Hola mundo simple
+	print("…")
+01.02 Hola mundo con main
+	def main():
+	→
+01.03 Suma de enteros con variables y salida con formato
+	print ("…%d…" % (x,…))
+01.04 Suma de número en coma flotante con variables y salida con formato
+	print ("…%14.8f…" % (x,…))
+01.15 Tabla de multiplicar con bucle for y rango
+	for i in range(0,10+1)
+	→	print("…% 3d…" %(…))
+01.17 Tabla de multiplicar con importación de funciones
+	from lib.jclib import tabla_multiplicar  # carpeta.nombre + funcion
+
+
