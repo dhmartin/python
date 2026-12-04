@@ -19,6 +19,9 @@ def tabla_multiplicar(n):
         producto = n * i
         lista_textos.append("%d × % 3d = % 4d" % (n, i, producto))
 
+    # Alternativamente, se podría definir la lista por comprensión:
+    # lista_textos = ["%d × % 3d = % 4d" % (n, i, n*i) for i in range(0, 10 + 1)]
+
     return lista_textos
 
 
