@@ -1,6 +1,7 @@
-import lib.smrlib as smrlib   # Importa el módulo smrlib.py
-# Importa la función print_err() del módulo smrlib.py
-from lib.smrlib import print_err
+import lib.smrlib as smrlib         # Importa el módulo smrlib.py
+
+from lib.smrlib import print_err    # Importa print_err() de smrlib
+from lib.smrlib import print_title  # Importa print_title() de smrlib
 
 
 def main():
@@ -14,8 +15,7 @@ def main():
     la pregunta hasta obtener una respuesta válida.
     '''
 
-    print('Tabla de multiplicar')
-    print('====================', end='\n\n')
+    print_title('Tabla de multiplicar')
 
     número = None
     while número is None:

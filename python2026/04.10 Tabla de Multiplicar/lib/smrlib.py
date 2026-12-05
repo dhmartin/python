@@ -44,14 +44,33 @@ def listar_textos(lista_textos):
     print()
 
 
-def print_err(mensaje, end="\n\n", prefix="  ** "):
+def print_err(mensaje, prefix="  ** ", end="\n\n"):
     """
     Imprime un mensaje de error en la salida de error estándar.
 
     Args:
         mensaje (str): El mensaje de error a imprimir.
+        prefix (str): El prefijo a usar antes del mensaje de error.
+            Por defecto es «  ** ».
+        end (str): El carácter de finalización a usar después del mensaje.
+            Por defecto es un salto de línea doble.
     """
     print("%s%s" % (prefix, mensaje), end=end)
+
+
+def print_title(texto, char="=", end="\n\n"):
+    """
+    Imprime un título en la salida estándar, con una línea de separación debajo del mismo.
+
+    Args:
+        texto (str): El texto del título a imprimir.
+        char (str): El carácter a usar para la línea de separación.
+            Por defecto es «=».
+        end (str): El carácter de finalización a usar después del título.
+            Por defecto es un salto de línea doble.
+    """
+    línea_separación = char * len(texto)
+    print('\n%s\n%s' % (texto, línea_separación), end=end)
 
 
 if __name__ == '__main__':
