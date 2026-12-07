@@ -1,6 +1,6 @@
 def main():
     '''
-    Descompone un número entero en sus factores y calcula su factorial.
+    Calcula el factorial de un número entero y lo descompone en sus factores.
     ```
     Ejemplo:
         5! = 5 × 4 × 3 × 2 × 1 = 120
@@ -10,7 +10,7 @@ def main():
         try:
             respuesta = input('Escriba un número entero: ')
             n = int(respuesta)
-            if n < 0:
+            if n <= 0:
                 raise ValueError('el número debe ser positivo')
             elif n > 20:
                 raise ValueError('el número debe ser menor que 20')
@@ -30,7 +30,7 @@ def main():
 
             separador = ' × ' if factor != n else ''
             texto = '%s%s%s' % (texto, separador, factor)
-        print('\t%d! = %s × 1 = %d' % (n, texto, factorial), end='\n\n')
+        print('\t%d! = %s = %d' % (n, texto, factorial), end='\n\n')
 
     print()
     n = pedir_numero()
