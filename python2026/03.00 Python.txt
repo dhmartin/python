@@ -39,3 +39,7 @@
 03.26 Entrada de número con bucle de reintento
 	while + try/except
 	bandera de acierto
+03.30 Entrada de número con bucle de reintento
+	while + None
+	str.format()
+
