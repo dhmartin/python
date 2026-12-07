@@ -1,4 +1,4 @@
-"""
+'''
 8-21
 
  8  9 10
@@ -6,7 +6,7 @@
 14 15 16
 17 18 19
 20 21
-"""
+'''
 
 
 def imprimir_lista(valores, columnas=3):
@@ -14,10 +14,10 @@ def imprimir_lista(valores, columnas=3):
     for dato in valores:
         columna = columna % columnas + 1
         if columna == columnas:
-            delimitador = "\n"
+            delimitador = '\n'
         else:
-            delimitador = " "
-        print("%6d" % dato, end=delimitador)
+            delimitador = ' '
+        print('%6d' % dato, end=delimitador)
     print()
 
 
@@ -31,5 +31,5 @@ def main():
     print()
 
 
-if __name__ == "__main__":
+if __name__ == '__main__':
     main()

@@ -54,8 +54,8 @@ lista.remove('cuatro')              # Busca y elimina el primer 'cuatro'
 f = lista.pop(-3)                   # Saca el antepenúltimo elemento
 i = lista.pop(-2)                   # Saca el penúltimo elemento
 n = lista.pop()                     # Saca el último elemento
-texto = "".join([f, i, n])          # Crea una cadena de texto con ellos
-print("«%s»" % texto)               # Muestra el texto entrecomillado
+texto = ''.join([f, i, n])          # Crea una cadena de texto con ellos
+print('«%s»' % texto)               # Muestra el texto entrecomillado
 
 for letra in texto:                 # Itera sobre cada letra del texto
     print('\t%s' % (letra))         # Muestra cada letra, con sangrado
@@ -70,10 +70,10 @@ buscado = '3'
 if buscado in lista:                # Comprueba si '3' está en la lista
     pos = lista.index(buscado)      # Posición del primer 3
     num = lista.count(buscado)      # Número de veces que aparece el 3
-    formato = "«%s» está en la lista %s,\nposición %d y aparece %d veces"
+    formato = '«%s» está en la lista %s,\nposición %d y aparece %d veces'
     print(formato % (buscado, lista, pos, num))
 else:
-    print("«%s» no está en la lista" % buscado)
+    print('«%s» no está en la lista' % buscado)
 
 
 list(range(-10, 10+1))              # Lista con datos de un rango

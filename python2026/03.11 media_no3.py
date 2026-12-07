@@ -1,4 +1,4 @@
-"""
+'''
 1 1 1.0
 2 3 1.5
 4 7 2.3333333333333335
@@ -16,7 +16,7 @@
 98 3267 49.5
 100 3367 50.25373134328358
     → +0050.2537
-"""
+'''
 
 
 def funcion():
@@ -32,8 +32,8 @@ def funcion():
         i += 1
 
     resultado = total / n
-    print("    → %+010.4f" % resultado)
+    print('    → %+010.4f' % resultado)
 
 
-if __name__ == "__main__":
+if __name__ == '__main__':
     funcion()
